@@ -60,7 +60,7 @@
         "jamesweb.dpdns.org"
       ],
       "description": "Free cybersecurity and legal ethical-hacking education from the James Series.",
-      "disambiguatingDescription": "James Web is an independent cybersecurity and ethical hacking education division of Luminary Technicals. It is not affiliated with NASA, ESA, CSA, or the James Webb Space Telescope (JWST).",
+      "disambiguatingDescription": "James Web is a cybersecurity education and research project under James Web Networking (JWN), a 100%-owned Private Sub-company of Luminary Technicals. It is not affiliated with NASA, ESA, CSA or the James Webb Space Telescope (JWST).",
       "inLanguage": "en-IN",
       "publisher": {
         "@id": "https://jamesweb.dpdns.org/#jwn"
@@ -161,7 +161,7 @@
       ],
       "identifier": {
         "@type": "PropertyValue",
-        "propertyID": "Luminary Technicals Identification Code (LTIC)",
+        "propertyID": "LTIC",
         "value": "LT-PSC-JWN-1"
       },
       "isPartOf": {
@@ -189,7 +189,7 @@
       "url": "https://abhinavranjan.qzz.io/",
       "image": "https://abhinavranjan.qzz.io/images/profile.png",
       "jobTitle": "Author of James Web Logical",
-      "description": "Author of James Web Logical and contributor to James Web educational resources.",
+      "description": "Author of James Web Logical.",
       "nationality": {
         "@type": "Country",
         "name": "India"
@@ -308,8 +308,6 @@
           },
           "offers": {
             "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "INR",
             "availability": "https://schema.org/InStock",
             "eligibleRegion": {
               "@type": "Country",
@@ -332,8 +330,6 @@
           },
           "offers": {
             "@type": "Offer",
-            "price": "3.00",
-            "priceCurrency": "USD",
             "availability": "https://schema.org/InStock",
             "url": "https://www.amazon.in/James-Web-Logical-Security-Simplified-ebook/dp/B0GYG67XF5",
             "seller": {
@@ -351,8 +347,6 @@
           "inLanguage": "en",
           "offers": {
             "@type": "Offer",
-            "price": "3.00",
-            "priceCurrency": "USD",
             "availability": "https://schema.org/InStock",
             "url": "https://play.google.com/store/books/details/Abhinav_Ranjan_James_Web_Logical?id=-9XVEQAAQBAJ&hl=en_IN",
             "seller": {
@@ -455,7 +449,7 @@
       "description": "James Web Networking (JWN) is a 100%-owned Private Sub-company of Luminary Technicals. Private Sub-company is an internal ownership classification and does not, by itself, establish separate Private Limited incorporation.",
       "identifier": {
         "@type": "PropertyValue",
-        "propertyID": "Luminary Technicals Identification Code (LTIC)",
+        "propertyID": "LTIC",
         "value": "LT-PSC-JWN"
       },
       "parentOrganization": {
@@ -1104,6 +1098,12 @@
     /* ── Trust, store buttons, upcoming slot, skip link ── */
     .skip-link { position: absolute; left: -999px; top: 8px; background: var(--blue); color: #fff; padding: 10px 16px; border-radius: 8px; z-index: 1000; text-decoration: none; font-weight: 700; }
     .skip-link:focus { left: 12px; }
+    .identity-strip{display:flex;align-items:center;gap:12px 18px;flex-wrap:wrap;margin:22px auto 0;padding:14px 18px;border:1px solid rgba(96,165,250,.32);border-radius:12px;background:rgba(15,40,75,.42);color:var(--text-muted);font-size:.86rem}
+    .identity-strip strong{color:var(--blue-glow);font:700 .7rem "JetBrains Mono",monospace;letter-spacing:.08em}
+    .identity-strip>a{font:800 .95rem "JetBrains Mono",monospace;color:#93c5fd;text-decoration:none}
+    .identity-strip span a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+    .identity-strip small{flex-basis:100%;color:var(--text-dim,#94a3b8);font-size:.74rem}
+    @media(max-width:560px){.identity-strip{align-items:flex-start;flex-direction:column;gap:6px}.identity-strip small{flex-basis:auto}}
     .hero-summary { max-width: 640px; margin: 18px auto 0; font-size: 0.98rem; color: var(--text-muted); line-height: 1.7; }
     .book-card { align-items: flex-start; }
     .book-card .book-meta h3 { font-size: 1.35rem; margin-bottom: 8px; }
@@ -1145,11 +1145,10 @@
         <span>JAMES</span> WEB
       </a>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#books">Books</a>
-        <a href="/learning/">Learning</a>
-        <a href="/reader/">Reader</a>
+        <a href="/">Home</a>
+        <a href="/learning/">Learn</a>
+        <a href="/reader/">Library</a>
         <a href="/about/">About</a>
-        <a href="/ethics/">Ethics</a>
       </nav>
       <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
         <span></span>
@@ -1293,7 +1292,7 @@
           </details>
           <details class="faq-item">
             <summary>Is James Web Logical free?</summary>
-            <p>The online edition is free to read in India with no login. Outside India, the Kindle edition on Amazon and the Google Play Books edition are listed at $3 USD.</p>
+            <p>The website provides online reading and a PDF download. Retail availability and regional prices are set by Amazon Kindle and Google Play Books and may vary.</p>
           </details>
           <details class="faq-item">
             <summary>Where can I get James Web Logical?</summary>
