@@ -12,6 +12,7 @@ const LASTMOD = process.env.LASTMOD || new Date().toISOString().slice(0, 10);
 
 const PAGES = [
   { path: '/' },
+  { path: '/books-library/logical.pdf' },
   { path: '/logical/', images: [
     '/assets/images/og-james-web-logical.jpg',
     '/assets/images/james-web-logical-book.jpg',
