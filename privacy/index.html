@@ -259,8 +259,8 @@
       <h2 id="stored">What is stored in your browser</h2>
       <p>Some interactive features store state in browser local storage on the device and browser profile in use. The reader does not provide account-based synchronisation for these values. Browser settings, extensions or profile-sync features may affect how local storage is handled.</p>
       <ul>
-        <li><strong>Reader:</strong> bookmarks and recently read book/page positions, stored under the reader’s local storage keys.</li>
-        <li><strong>Legal Lab Checklist:</strong> checklist selections on the James Web Logical page, stored locally by the browser.</li>
+        <li><strong>Reader:</strong> bookmarks and recently read book/page positions, stored in local storage under the <code>jw-bookmarks</code> and <code>jw-recent</code> keys.</li>
+        <li><strong>Legal Lab Checklist:</strong> checklist selections on the James Web Logical page, stored in local storage under the <code>jamesWebChecklist</code> key.</li>
         <li><strong>Offline support:</strong> the service worker uses Cache Storage for selected site pages, assets and the James Web Logical PDF. Cache entries may be replaced when the service-worker version changes.</li>
       </ul>
       <p>You can remove all of this by clearing site data for jamesweb.dpdns.org in your browser settings.</p>
