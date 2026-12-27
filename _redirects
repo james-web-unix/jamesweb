@@ -19,6 +19,8 @@ http://jamesweb.dpdns.org/* https://jamesweb.dpdns.org/:splat 301!
 /privacy /privacy/ 301
 /disclaimer /disclaimer/ 301
 /corrections /corrections/ 301
+/updates /updates/ 301
+/updates/index.html /updates/ 301!
 
 # PDF / BOOK COMPATIBILITY (internal rewrites, the visible URL does not change)
 /assets/pdf/* /books-library/:splat 200
