@@ -3056,18 +3056,26 @@
 
     function saveChecklist() {
       const states = Array.from(document.querySelectorAll('.check-item')).map(el => el.classList.contains('checked'));
-      localStorage.setItem('jamesWebChecklist', JSON.stringify(states));
+      try {
+        localStorage.setItem('jamesWebChecklist', JSON.stringify(states));
+      } catch (err) {
+        console.warn('Legal Lab Checklist could not be saved in this browser:', err);
+      }
     }
 
     function loadChecklist() {
-      const saved = localStorage.getItem('jamesWebChecklist');
-      if (saved) {
+      try {
+        const saved = localStorage.getItem('jamesWebChecklist');
+        if (!saved) return;
         const states = JSON.parse(saved);
+        if (!Array.isArray(states)) return;
         const items = document.querySelectorAll('.check-item');
         states.forEach((state, i) => {
-          if (state && items[i]) items[i].classList.add('checked');
+          if (state === true && items[i]) items[i].classList.add('checked');
         });
         updateChecklistResult();
+      } catch (err) {
+        console.warn('Legal Lab Checklist could not be restored in this browser:', err);
       }
     }
 
