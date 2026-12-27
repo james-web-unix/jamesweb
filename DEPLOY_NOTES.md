@@ -1,38 +1,47 @@
-# James Web — SEO / AEO / GEO / E-E-A-T build notes (3 Oct 2026)
+# James Web — Website Revision 2026-12-28
 
-Deploy: upload this folder to Netlify as before (publish dir `.`). Then see "After deploy".
+## Review branch
+This branch implements the 28 December 2026 website revision notice. It is intended for review and deployment testing. Main has not been changed by this revision.
 
-## What changed
-- **Entity graph on every page** (JSON-LD): Luminary Technicals > James Web (division) > Luminary Books (imprint) > James Web Logical (Book) with the author as Person. Same `@id`s everywhere.
-- **Book schema**: real chapter titles (they now match the page), Kindle + Google Play + online `workExample`s with Offers (free in India, $3 USD stores), ASIN `B0GYG67XF5`. Fake ISBN removed.
-- **Cover as OG image on `/logical/` only** (`og-james-web-logical.jpg`, 1200x630, whole banner kept). The book crop `james-web-logical-book.jpg` is used as the on-page book preview (home card, reader card, schema image). Other pages keep the logo.
-- **Store buttons** (Amazon Kindle, Google Play Books) on home, `/logical/` hero + pricing, About. HTTPS links, `rel="noopener noreferrer"`.
-- **Upcoming slot**: "James Web Onion Mode — Coming soon" on home, `/logical/`, Learning Portal. No schema/price/ISBN until it exists.
-- **AEO/GEO**: FAQ (8 Q&As, visible text = schema text), HowTo for the Legal Lab Checklist, Speakable, `llms.txt`, disambiguation from the James Webb Space Telescope.
-- **E-E-A-T pages**: `/about/`, `/ethics/`, `/contact/`, `/privacy/`, `/disclaimer/`, `/corrections/` (+ dated change log), `/.well-known/security.txt`.
-- **Removed `seo-engine.js`**: it rewrote canonicals/OG at runtime and injected a conflicting WebSite schema. All metadata is static HTML now.
-- **Privacy**: removed exact birth date, city, coordinates (ICBM) and the age stat; region only (`IN-BR`, "Bihar, India").
-- **Unsourced claims removed** (Guinness / Golden Book / "youngest" / "2x World Record Holder") from page, FAQ and schema. See below to put them back with proof.
-- **Redirects**: single source `_redirects` (correct old domain `james-web-unix.netlify.app`; `netlify.toml` no longer duplicates it). Clean URLs, `/index.html` duplicates redirect.
-- **Sitemap**: one generator (`scripts/generate-sitemap.js`), all 10 pages, image entries for the book page. Old root generator deleted.
-- **Headers**: HSTS added, deprecated X-XSS-Protection dropped, JS/CSS no longer cached "immutable" for a year (they are not fingerprinted).
-- `/logical/` page went from 489 KB to ~100 KB (the cover was embedded as base64).
+## Organisational hierarchy
+- Luminary Technicals is the parent organisation.
+- James Web Networking (JWN) is designated as a 100%-owned Private Sub-company of Luminary Technicals; this is an internal ownership classification and does not, by itself, establish separate Private Limited incorporation.
+- JWN LTIC: LT-PSC-JWN.
+- James Web is a registered project under JWN; LTIC: LT-PSC-JWN-1.
+- JSET is a separate research concept under JWN; LTIC: LT-PSC-JWN-2. Proposed capabilities are not represented as operational.
+- James Web Logical is published by Luminary Books under Luminary Literacy; it is a publication, not an automatically classified JWN project.
 
-## Needs you
-1. **Check both store links open the right listing.** The Amazon URL slug reads "Security Simplified", which differs from the book's subtitle. If the Amazon title differs, update it everywhere (search `B0GYG67XF5`).
-2. **Recognition claims**: when you have a certificate or official listing URL, add a "Recognition" section to `/about/` with the link, then add `award` to the Person node. Do not add them without a source.
-3. **ISBN**: if the book has one, add `"isbn"` to the Book and the Kindle/Play workExamples.
-4. **Social profiles**: add any official profiles (YouTube, LinkedIn, GitHub) to the Person `sameAs` in the Person node (search `"sameAs"` in each page).
-5. **Contact email**: Contact page and `security.txt` use the Luminary Technicals site as the channel. Add a real mailbox if you want one.
+## Register dependency
+The connected GitHub account has access to the James Web and JWN repositories but not the source repository for the Luminary Technicals official register. The public register index identifies JWN as a Private Sub-company, while its individual live profile routes currently redirect to older Directive pages and display LT-DSC codes. The public parent profile routes must be corrected before LTIC links can be called verified or the ecosystem considered fully synchronised. Until then, site LTIC anchors point to the official Private Sub-companies directory.
 
-## After deploy
-1. Google Search Console: submit `https://jamesweb.dpdns.org/sitemap.xml`, then Request Indexing for `/`, `/logical/`, `/about/`, `/ethics/`.
-2. Bing Webmaster Tools: add the site (import from Search Console), submit the sitemap, then run `node scripts/indexnow.js`.
-3. Test `/` and `/logical/` in Google's Rich Results Test and validator.schema.org.
-4. Test the share preview of `/logical/` (Facebook Sharing Debugger, X/LinkedIn inspectors). They cache old previews, so re-scrape once.
+## Reader
+- The canonical reader URL is `/reader/?book=logical`.
+- Legacy `/reader/?logical` links remain accepted.
+- An empty `book=` parameter no longer falls through to a false book ID.
+- PDF.js unavailability produces a retry path and a direct PDF link.
+- Bookmarks and recently-read data use guarded local storage access.
+- The PDF source is `/books-library/logical.pdf`.
 
-## When James Web Onion Mode is released
-Add a Book node (copy `book_node` in the schema), store links and ISBN; add it to home `#books`, `learning/` `COURSES`, `reader/` `BOOKS`, `llms.txt`, `sitemap`; remove "Coming soon".
+## Offline and privacy
+- Service-worker cache version was incremented.
+- Core Updates and security.txt paths are added to the precache.
+- The Logical PDF is precached and runtime-cached after successful requests for offline reuse.
+- PDF.js and font/icon CDN resources may still require network access unless the browser has cached them.
+- Reader bookmarks, recent-reading state and the Legal Lab checklist are local browser state; hosting logs and external resource requests are disclosed in the Privacy Policy.
 
-## Bigger lever
-`.dpdns.org` is a free shared subdomain, which limits how much authority Google assigns. A custom domain (with the 301s already in place) would help more than any markup.
+## Learning
+- James Web Logical remains the only released learning resource.
+- The catalogue includes search and no-results messaging, plus difficulty and prerequisites.
+- James Web Onion Mode remains Coming Soon.
+- No unsupported progress-tracking capability is advertised.
+
+## Still required before release approval
+1. Correct the upstream Luminary Technicals profile records so JWN and child projects show LT-PSC codes and the Private Sub-company classification on the actual live destination URLs.
+2. Confirm the direct LTIC profile destinations after that correction.
+3. Verify Amazon Kindle and Google Play Books availability and regional prices; no fixed worldwide retail price is claimed.
+4. Test the deployed reader for direct load, refresh, page/chapter navigation, search, bookmarks, recent reading, mobile layout, zoom and fullscreen.
+5. Test PDF offline availability after first successful fetch and service-worker updates.
+6. Test contact and security reporting routes.
+7. Run browser console/network, accessibility, sitemap, robots and structured-data checks after deployment.
+
+Do not mark the revision complete until the reader, project identity, LTIC integration and all critical release checks have passed.
