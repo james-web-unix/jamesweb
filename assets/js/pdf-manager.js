@@ -1,13 +1,12 @@
 /**
  * PDF Manager System for James Web Portal
- * Handles PDF metadata, downloads, and page count accuracy
- * @version 1.0.0
+ * Handles PDF metadata and download links without analytics or tracking
+ * @version 1.1.0
  */
 
 class PDFManager {
   constructor(options = {}) {
     this.basePath = options.basePath || '/books-library/';
-    this.cacheKey = 'jamesweb_pdf_cache';
     this.books = new Map();
     this.init();
   }
@@ -35,7 +34,8 @@ class PDFManager {
         filename: 'logical.pdf',
         pages: 24,
         size: '4.8 MB',
-        published: '2026-05-01',
+        edition: 'First Edition',
+        publicationYear: 2026,
         version: '1.0',
         description: 'A comprehensive 24-page guide to ethical hacking, Kali Linux, and cybersecurity',
         chapters: 5,
@@ -65,7 +65,7 @@ class PDFManager {
   }
 
   /**
-   * Create download link with tracking
+   * Create a direct download link
    */
   createDownloadLink(bookId) {
     const book = this.getBook(bookId);
@@ -75,51 +75,7 @@ class PDFManager {
     link.href = book.downloadUrl;
     link.download = `${book.id}-${book.version}.pdf`;
     link.dataset.bookId = bookId;
-    link.addEventListener('click', () => this.trackDownload(bookId));
     return link;
-  }
-
-  /**
-   * Track PDF downloads for analytics
-   */
-  trackDownload(bookId) {
-    const book = this.getBook(bookId);
-    if (!book) return;
-
-    const event = {
-      type: 'pdf_download',
-      bookId: bookId,
-      title: book.title,
-      timestamp: new Date().toISOString(),
-      userAgent: navigator.userAgent
-    };
-
-    // Send to analytics if available
-    if (window.gtag) {
-      window.gtag('event', 'file_download', {
-        file_name: book.filename,
-        file_extension: 'pdf'
-      });
-    }
-
-    // Store local analytics
-    this.storeAnalytics(event);
-  }
-
-  /**
-   * Store analytics locally
-   */
-  storeAnalytics(event) {
-    const key = 'jamesweb_analytics';
-    const analytics = JSON.parse(localStorage.getItem(key) || '[]');
-    analytics.push(event);
-    
-    // Keep only last 100 events
-    if (analytics.length > 100) {
-      analytics.shift();
-    }
-    
-    localStorage.setItem(key, JSON.stringify(analytics));
   }
 
   /**
@@ -183,7 +139,11 @@ class PDFManager {
       },
       publisher: {
         '@type': 'Organization',
-        name: 'Luminary Books'
+        name: 'Luminary Books',
+        parentOrganization: {
+          '@type': 'Organization',
+          name: 'Luminary Literacy'
+        }
       },
       numberOfPages: 24, // Accurate page count
       url: 'https://jamesweb.dpdns.org/logical/'
@@ -194,7 +154,7 @@ class PDFManager {
 // Initialize on DOM ready
 document.addEventListener('DOMContentLoaded', () => {
   window.pdfManager = new PDFManager({
-    basePath: '/books/'
+    basePath: '/books-library/'
   });
 });
 

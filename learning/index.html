@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Learning Portal — All Courses | James Web</title>
 
-  <meta name="description" content="Browse every course in the James Series learning portal, starting with James Web Logical — a complete guide to ethical hacking, tools, security and logical thinking. New courses are added regularly.">
+  <meta name="description" content="Browse every course in the James Series learning portal, starting with James Web Logical — a complete guide to ethical hacking, tools, security and logical thinking. Only released resources are listed as available.">
   <meta name="keywords" content="James Web learning portal, ethical hacking courses, cybersecurity courses, James Web Logical, AR Abhinav Ranjan">
   <meta name="author" content="AR. Abhinav Ranjan">
   <meta name="robots" content="index, follow">
@@ -44,10 +44,10 @@
         "jamesweb.dpdns.org"
       ],
       "description": "Free cybersecurity and legal ethical-hacking education from the James Series.",
-      "disambiguatingDescription": "James Web is an independent cybersecurity and ethical hacking education division of Luminary Technicals. It is not affiliated with NASA, ESA, CSA, or the James Webb Space Telescope (JWST).",
+      "disambiguatingDescription": "James Web is an James Web is a cybersecurity education and research project under James Web Networking (JWN), a 100%-owned Private Sub-company of Luminary Technicals.. It is not affiliated with NASA, ESA, CSA, or the James Webb Space Telescope (JWST).",
       "inLanguage": "en-IN",
       "publisher": {
-        "@id": "https://jamesweb.dpdns.org/#james-web"
+        "@id": "https://jamesweb.dpdns.org/#jwn"
       },
       "creator": {
         "@id": "https://jamesweb.dpdns.org/#person"
@@ -70,7 +70,7 @@
         "@id": "https://jamesweb.dpdns.org/#person"
       },
       "publisher": {
-        "@id": "https://jamesweb.dpdns.org/#james-web"
+        "@id": "https://jamesweb.dpdns.org/#jwn"
       },
       "dateModified": "2026-10-03",
       "primaryImageOfPage": {
@@ -125,21 +125,21 @@
       "@type": "Organization",
       "@id": "https://jamesweb.dpdns.org/#organization",
       "name": "Luminary Technicals",
-      "url": "https://luminarytechnicals.dpdns.org",
+      "url": "https://luminarytechnicals.dpdns.org/",
       "founder": {
         "@id": "https://jamesweb.dpdns.org/#person"
       },
       "department": [
         {
-          "@id": "https://jamesweb.dpdns.org/#james-web"
+          "@id": "https://jamesweb.dpdns.org/#jwn"
         },
         {
-          "@id": "https://jamesweb.dpdns.org/#luminary-books"
+          "@id": "https://jamesweb.dpdns.org/#luminary-literacy"
         }
       ]
     },
     {
-      "@type": "Organization",
+      "@type": "CreativeWork",
       "@id": "https://jamesweb.dpdns.org/#james-web",
       "name": "James Web",
       "alternateName": [
@@ -153,14 +153,8 @@
         "width": 512,
         "height": 512
       },
-      "description": "James Web is a division of Luminary Technicals focused on legal ethical-hacking learning and research. It publishes the James Series of books and a free online reader.",
-      "disambiguatingDescription": "James Web is an independent cybersecurity and ethical hacking education division of Luminary Technicals. It is not affiliated with NASA, ESA, CSA, or the James Webb Space Telescope (JWST).",
-      "parentOrganization": {
-        "@id": "https://jamesweb.dpdns.org/#organization"
-      },
-      "founder": {
-        "@id": "https://jamesweb.dpdns.org/#person"
-      },
+      "description": "James Web is a cybersecurity education and research project under James Web Networking (JWN), a 100%-owned Private Sub-company of Luminary Technicals.",
+      "disambiguatingDescription": "James Web is a cybersecurity education and research project under James Web Networking (JWN), a 100%-owned Private Sub-company of Luminary Technicals. It is not affiliated with NASA, ESA, CSA or the James Webb Space Telescope (JWST).",
       "slogan": "Learn. Practice. Protect.",
       "knowsAbout": [
         "Ethical hacking",
@@ -169,15 +163,23 @@
         "Cybersecurity education",
         "Digital logic",
         "Legal practice labs"
-      ]
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Luminary Technicals Identification Code (LTIC)",
+        "value": "LT-PSC-JWN-1"
+      },
+      "isPartOf": {
+        "@id": "https://jamesweb.dpdns.org/#jwn"
+      }
     },
     {
       "@type": "Organization",
       "@id": "https://jamesweb.dpdns.org/#luminary-books",
       "name": "Luminary Books",
-      "description": "The publishing imprint of Luminary Technicals. It publishes the James Series.",
+      "description": "Publishing imprint under Luminary Literacy. Publisher of James Web Logical.",
       "parentOrganization": {
-        "@id": "https://jamesweb.dpdns.org/#organization"
+        "@id": "https://jamesweb.dpdns.org/#luminary-literacy"
       }
     },
     {
@@ -187,14 +189,11 @@
       "alternateName": "Abhinav Ranjan",
       "url": "https://abhinavranjan.netlify.app",
       "image": "https://abhinavranjan.qzz.io/images/profile.png",
-      "jobTitle": "Cybersecurity Educator and Founder, Luminary Technicals",
-      "description": "Cybersecurity educator from India and founder of Luminary Technicals, the organization behind James Web. Author of James Web Logical.",
+      "jobTitle": "Author of James Web Logical",
+      "description": "Author of James Web Logical and contributor to James Web educational resources.",
       "nationality": {
         "@type": "Country",
         "name": "India"
-      },
-      "worksFor": {
-        "@id": "https://jamesweb.dpdns.org/#organization"
       },
       "sameAs": [
         "https://abhinavranjan.qzz.io",
@@ -282,23 +281,23 @@
           "@id": "https://jamesweb.dpdns.org/logical/#online-edition",
           "bookFormat": "https://schema.org/EBook",
           "name": "James Web Logical (online edition)",
-          "url": "https://jamesweb.dpdns.org/reader/?logical",
+          "url": "https://jamesweb.dpdns.org/reader/?book=logical",
           "inLanguage": "en",
           "isAccessibleForFree": true,
           "potentialAction": {
             "@type": "ReadAction",
-            "target": "https://jamesweb.dpdns.org/reader/?logical"
+            "target": "https://jamesweb.dpdns.org/reader/?book=logical"
           },
           "offers": {
             "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "INR",
+            
+            
             "availability": "https://schema.org/InStock",
             "eligibleRegion": {
               "@type": "Country",
               "name": "India"
             },
-            "url": "https://jamesweb.dpdns.org/reader/?logical"
+            "url": "https://jamesweb.dpdns.org/reader/?book=logical"
           }
         },
         {
@@ -315,8 +314,8 @@
           },
           "offers": {
             "@type": "Offer",
-            "price": "3.00",
-            "priceCurrency": "USD",
+            
+            
             "availability": "https://schema.org/InStock",
             "url": "https://www.amazon.in/James-Web-Logical-Security-Simplified-ebook/dp/B0GYG67XF5",
             "seller": {
@@ -334,8 +333,8 @@
           "inLanguage": "en",
           "offers": {
             "@type": "Offer",
-            "price": "3.00",
-            "priceCurrency": "USD",
+            
+            
             "availability": "https://schema.org/InStock",
             "url": "https://play.google.com/store/books/details/Abhinav_Ranjan_James_Web_Logical?id=-9XVEQAAQBAJ&hl=en_IN",
             "seller": {
@@ -345,13 +344,50 @@
           }
         }
       ]
+    },
+    {
+      "@id": "https://jamesweb.dpdns.org/#jwn",
+      "@type": "Organization",
+      "name": "James Web Networking",
+      "alternateName": "JWN",
+      "url": "https://jwn.qzz.io/",
+      "description": "James Web Networking (JWN) is a 100%-owned Private Sub-company of Luminary Technicals. Private Sub-company is an internal ownership classification and does not, by itself, establish separate Private Limited incorporation.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Luminary Technicals Identification Code (LTIC)",
+        "value": "LT-PSC-JWN"
+      },
+      "parentOrganization": {
+        "@id": "https://jamesweb.dpdns.org/#organization"
+      }
+    },
+    {
+      "@id": "https://jamesweb.dpdns.org/#luminary-literacy",
+      "@type": "Organization",
+      "name": "Luminary Literacy",
+      "description": "Private Organ of Luminary Technicals responsible for education, publishing and literacy initiatives.",
+      "parentOrganization": {
+        "@id": "https://jamesweb.dpdns.org/#organization"
+      }
+    },
+    {
+      "@id": "https://jamesweb.dpdns.org/#jset",
+      "@type": "CreativeWork",
+      "name": "JSET",
+      "description": "A separate research concept associated with James Web Networking. Proposed capabilities are not represented as operational features.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Luminary Technicals Identification Code (LTIC)",
+        "value": "LT-PSC-JWN-2"
+      },
+      "isPartOf": {
+        "@id": "https://jamesweb.dpdns.org/#jwn"
+      }
     }
   ]
 }
-  </script>
+</script>
 
-  <meta name="geo.region" content="IN-BR">
-  <meta name="geo.placename" content="Bihar, India">
   <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg">
   <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
   <link rel="manifest" href="../manifest.json">
@@ -481,7 +517,7 @@
     .course-card-add i { font-size: 2.2rem; color: var(--text-dim); }
     .course-card-add p { font-size: 0.82rem; color: var(--text-dim); max-width: 220px; line-height: 1.5; }
 
-    #empty-state { text-align: center; color: var(--text-dim); padding: 60px 0; display: none; }
+    .course-search-label{display:block;color:var(--text-muted);font-size:.82rem;margin:0 0 8px}.course-search{display:block;width:100%;max-width:620px;margin:0 auto 26px;padding:14px 16px;border:1px solid var(--border-bright);border-radius:12px;background:var(--glass-strong);color:var(--text);font:inherit}.course-search:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.course-prereq{font-size:.78rem;color:var(--text-muted);line-height:1.5}#empty-state { text-align: center; color: var(--text-dim); padding: 60px 0; display: none; }
     .site-foot { text-align: center; padding: 40px 20px 60px; font-size: 0.85rem; color: #8a8ba0; }
   .site-foot a { color: #a0a0b0; text-decoration: none; }
   .site-foot a:hover { color: #fff; }
@@ -504,14 +540,14 @@
     <div class="hub-header">
       <img src="../assets/images/logo.svg" alt="James Web logo">
       <h1>Learning Portal</h1>
-      <p>Every course in the James Series, in one place. Pick a course below to see its chapters, FAQs and how to start reading — new courses are added here as they launch.</p>
+      <p>Explore released courses and reading resources. Each listing includes its level, prerequisites and a direct route to the corresponding material. Planned titles are not presented as released.</p>
     </div>
 
-    <div class="course-grid" id="course-grid" role="list"></div>
-    <p id="empty-state">No courses match your search.</p>
+    <label for="course-search" class="course-search-label">Search the catalogue</label><input id="course-search" class="course-search" type="search" placeholder="Search courses, topics or difficulty..." autocomplete="off"><div class="course-grid" id="course-grid" role="list"></div>
+    <p id="empty-state">No available courses match that search. Try another topic or clear the search field.</p>
   </main>
 
-  <footer class="site-foot"><nav aria-label="Footer"><a href="/about/">About</a> &middot; <a href="/ethics/">Ethics &amp; Responsible Use</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/disclaimer/">Disclaimer</a> &middot; <a href="/corrections/">Corrections</a></nav><p>&copy; 2026 James Web, a division of <a href="https://luminarytechnicals.dpdns.org">Luminary Technicals</a>.</p></footer>
+  <footer class="site-foot"><nav aria-label="Footer"><a href="/updates/">Updates</a><a href="/about/">About</a><a href="/ethics/">Ethics &amp; Responsible Use</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/disclaimer/">Disclaimer</a><a href="/corrections/">Corrections</a></nav><p>&copy; 2026 James Web, a registered project under <a href="https://jwn.qzz.io/">James Web Networking (JWN)</a>.</p></footer>
 
   <script>
     // ════════════════════════════════════════════════════════════
@@ -529,21 +565,25 @@
         gradient: 'linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)',
         tags: ['Ethical Hacking', 'Kali Linux', 'Beginner'],
         pages: 24,
+        difficulty: 'Beginner',
+        prerequisites: 'No prior cybersecurity experience required; basic computer familiarity is helpful.',
         href: '/logical/'
       }
       // ← Add more courses here as new books/courses launch.
     ];
 
-    function renderCourses() {
+    function renderCourses(query = "") {
       const grid = document.getElementById('course-grid');
       const empty = document.getElementById('empty-state');
       grid.innerHTML = '';
+      const needle = query.trim().toLowerCase();
+      const visibleCourses = COURSES.filter(course => [course.title, course.desc, course.difficulty, course.prerequisites, ...(course.tags || [])].join(' ').toLowerCase().includes(needle));
 
-      if (!COURSES.length) {
+      if (!visibleCourses.length) {
         empty.style.display = 'block';
       } else {
         empty.style.display = 'none';
-        COURSES.forEach((course, i) => {
+        visibleCourses.forEach((course, i) => {
           const card = document.createElement('a');
           card.className = 'course-card';
           card.href = course.href;
@@ -558,6 +598,7 @@
             <div class="course-tags">
               ${course.tags.map(t => `<span class="course-tag">${t}</span>`).join('')}
             </div>
+            <p class="course-prereq"><strong>Level:</strong> ${course.difficulty || "Not specified"}<br><strong>Prerequisites:</strong> ${course.prerequisites || "See course page"}</p>
             <div class="course-meta">
               <span>${course.pages} pages</span>
               <span class="course-cta">View course →</span>
@@ -577,6 +618,7 @@
       grid.appendChild(addCard);
     }
 
+    document.getElementById("course-search").addEventListener("input", event => renderCourses(event.target.value));
     renderCourses();
   </script>
 </body>

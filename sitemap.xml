@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jamesweb.dpdns.org/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://jamesweb.dpdns.org/assets/images/og-image.jpg</image:loc>
       <image:title>James Web Portal — Ethical Hacking &amp; Cybersecurity Guide Banner</image:title>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://jamesweb.dpdns.org/logical/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://jamesweb.dpdns.org/assets/images/og-james-web-logical.jpg</image:loc>
       <image:title>James Web Logical Book Open Graph Banner</image:title>
@@ -34,11 +34,11 @@
   </url>
   <url>
     <loc>https://jamesweb.dpdns.org/books-library/logical.pdf</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jamesweb.dpdns.org/learning/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://jamesweb.dpdns.org/assets/images/og-image.jpg</image:loc>
       <image:title>James Web Learning Portal</image:title>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://jamesweb.dpdns.org/reader/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://jamesweb.dpdns.org/assets/images/og-image.jpg</image:loc>
       <image:title>James Web Immersive Reader</image:title>
@@ -58,26 +58,30 @@
   </url>
   <url>
     <loc>https://jamesweb.dpdns.org/about/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jamesweb.dpdns.org/ethics/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jamesweb.dpdns.org/contact/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jamesweb.dpdns.org/privacy/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jamesweb.dpdns.org/disclaimer/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jamesweb.dpdns.org/corrections/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://jamesweb.dpdns.org/updates/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>

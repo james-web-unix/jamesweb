@@ -1,7 +1,7 @@
 {
-  "name": "James Web Portal",
+  "name": "James Web — Cybersecurity Education & Research",
   "short_name": "James Web",
-  "description": "Free legal ethical-hacking education from the James Series, a Luminary Technicals division.",
+  "description": "James Web is a cybersecurity education and research project under James Web Networking (JWN), a 100%-owned Private Sub-company of Luminary Technicals. Permission-first learning and research.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -43,7 +43,7 @@
   "shortcuts": [
     {
       "name": "Read James Web Logical",
-      "url": "/reader/?logical"
+      "url": "/reader/?book=logical"
     },
     {
       "name": "Ethics & Responsible Use",

@@ -42,10 +42,10 @@
         "jamesweb.dpdns.org"
       ],
       "description": "Free cybersecurity and legal ethical-hacking education from the James Series.",
-      "disambiguatingDescription": "James Web is an independent cybersecurity and ethical hacking education division of Luminary Technicals. It is not affiliated with NASA, ESA, CSA, or the James Webb Space Telescope (JWST).",
+      "disambiguatingDescription": "James Web is an James Web is a cybersecurity education and research project under James Web Networking (JWN), a 100%-owned Private Sub-company of Luminary Technicals.. It is not affiliated with NASA, ESA, CSA, or the James Webb Space Telescope (JWST).",
       "inLanguage": "en-IN",
       "publisher": {
-        "@id": "https://jamesweb.dpdns.org/#james-web"
+        "@id": "https://jamesweb.dpdns.org/#jwn"
       },
       "creator": {
         "@id": "https://jamesweb.dpdns.org/#person"
@@ -68,7 +68,7 @@
         "@id": "https://jamesweb.dpdns.org/#person"
       },
       "publisher": {
-        "@id": "https://jamesweb.dpdns.org/#james-web"
+        "@id": "https://jamesweb.dpdns.org/#jwn"
       },
       "dateModified": "2026-10-03",
       "primaryImageOfPage": {
@@ -107,21 +107,21 @@
       "@type": "Organization",
       "@id": "https://jamesweb.dpdns.org/#organization",
       "name": "Luminary Technicals",
-      "url": "https://luminarytechnicals.dpdns.org",
+      "url": "https://luminarytechnicals.dpdns.org/",
       "founder": {
         "@id": "https://jamesweb.dpdns.org/#person"
       },
       "department": [
         {
-          "@id": "https://jamesweb.dpdns.org/#james-web"
+          "@id": "https://jamesweb.dpdns.org/#jwn"
         },
         {
-          "@id": "https://jamesweb.dpdns.org/#luminary-books"
+          "@id": "https://jamesweb.dpdns.org/#luminary-literacy"
         }
       ]
     },
     {
-      "@type": "Organization",
+      "@type": "CreativeWork",
       "@id": "https://jamesweb.dpdns.org/#james-web",
       "name": "James Web",
       "alternateName": [
@@ -135,14 +135,8 @@
         "width": 512,
         "height": 512
       },
-      "description": "James Web is a division of Luminary Technicals focused on legal ethical-hacking learning and research. It publishes the James Series of books and a free online reader.",
-      "disambiguatingDescription": "James Web is an independent cybersecurity and ethical hacking education division of Luminary Technicals. It is not affiliated with NASA, ESA, CSA, or the James Webb Space Telescope (JWST).",
-      "parentOrganization": {
-        "@id": "https://jamesweb.dpdns.org/#organization"
-      },
-      "founder": {
-        "@id": "https://jamesweb.dpdns.org/#person"
-      },
+      "description": "James Web is a cybersecurity education and research project under James Web Networking (JWN), a 100%-owned Private Sub-company of Luminary Technicals.",
+      "disambiguatingDescription": "James Web is a cybersecurity education and research project under James Web Networking (JWN), a 100%-owned Private Sub-company of Luminary Technicals. It is not affiliated with NASA, ESA, CSA or the James Webb Space Telescope (JWST).",
       "slogan": "Learn. Practice. Protect.",
       "knowsAbout": [
         "Ethical hacking",
@@ -151,15 +145,23 @@
         "Cybersecurity education",
         "Digital logic",
         "Legal practice labs"
-      ]
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Luminary Technicals Identification Code (LTIC)",
+        "value": "LT-PSC-JWN-1"
+      },
+      "isPartOf": {
+        "@id": "https://jamesweb.dpdns.org/#jwn"
+      }
     },
     {
       "@type": "Organization",
       "@id": "https://jamesweb.dpdns.org/#luminary-books",
       "name": "Luminary Books",
-      "description": "The publishing imprint of Luminary Technicals. It publishes the James Series.",
+      "description": "Publishing imprint under Luminary Literacy. Publisher of James Web Logical.",
       "parentOrganization": {
-        "@id": "https://jamesweb.dpdns.org/#organization"
+        "@id": "https://jamesweb.dpdns.org/#luminary-literacy"
       }
     },
     {
@@ -169,14 +171,11 @@
       "alternateName": "Abhinav Ranjan",
       "url": "https://abhinavranjan.netlify.app",
       "image": "https://abhinavranjan.qzz.io/images/profile.png",
-      "jobTitle": "Cybersecurity Educator and Founder, Luminary Technicals",
-      "description": "Cybersecurity educator from India and founder of Luminary Technicals, the organization behind James Web. Author of James Web Logical.",
+      "jobTitle": "Author of James Web Logical",
+      "description": "Author of James Web Logical and contributor to James Web educational resources.",
       "nationality": {
         "@type": "Country",
         "name": "India"
-      },
-      "worksFor": {
-        "@id": "https://jamesweb.dpdns.org/#organization"
       },
       "sameAs": [
         "https://abhinavranjan.qzz.io",
@@ -217,7 +216,7 @@
         "@type": "BookSeries",
         "name": "The James Series",
         "publisher": {
-          "@id": "https://jamesweb.dpdns.org/#james-web"
+          "@id": "https://jamesweb.dpdns.org/#luminary-books"
         }
       },
       "datePublished": "2026-05-01",
@@ -264,23 +263,23 @@
           "@id": "https://jamesweb.dpdns.org/logical/#online-edition",
           "bookFormat": "https://schema.org/EBook",
           "name": "James Web Logical (online edition)",
-          "url": "https://jamesweb.dpdns.org/reader/?logical",
+          "url": "https://jamesweb.dpdns.org/reader/?book=logical",
           "inLanguage": "en",
           "isAccessibleForFree": true,
           "potentialAction": {
             "@type": "ReadAction",
-            "target": "https://jamesweb.dpdns.org/reader/?logical"
+            "target": "https://jamesweb.dpdns.org/reader/?book=logical"
           },
           "offers": {
             "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "INR",
+            
+            
             "availability": "https://schema.org/InStock",
             "eligibleRegion": {
               "@type": "Country",
               "name": "India"
             },
-            "url": "https://jamesweb.dpdns.org/reader/?logical"
+            "url": "https://jamesweb.dpdns.org/reader/?book=logical"
           }
         },
         {
@@ -297,8 +296,8 @@
           },
           "offers": {
             "@type": "Offer",
-            "price": "3.00",
-            "priceCurrency": "USD",
+            
+            
             "availability": "https://schema.org/InStock",
             "url": "https://www.amazon.in/James-Web-Logical-Security-Simplified-ebook/dp/B0GYG67XF5",
             "seller": {
@@ -316,8 +315,8 @@
           "inLanguage": "en",
           "offers": {
             "@type": "Offer",
-            "price": "3.00",
-            "priceCurrency": "USD",
+            
+            
             "availability": "https://schema.org/InStock",
             "url": "https://play.google.com/store/books/details/Abhinav_Ranjan_James_Web_Logical?id=-9XVEQAAQBAJ&hl=en_IN",
             "seller": {
@@ -327,13 +326,50 @@
           }
         }
       ]
+    },
+    {
+      "@id": "https://jamesweb.dpdns.org/#jwn",
+      "@type": "Organization",
+      "name": "James Web Networking",
+      "alternateName": "JWN",
+      "url": "https://jwn.qzz.io/",
+      "description": "James Web Networking (JWN) is a 100%-owned Private Sub-company of Luminary Technicals. Private Sub-company is an internal ownership classification and does not, by itself, establish separate Private Limited incorporation.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Luminary Technicals Identification Code (LTIC)",
+        "value": "LT-PSC-JWN"
+      },
+      "parentOrganization": {
+        "@id": "https://jamesweb.dpdns.org/#organization"
+      }
+    },
+    {
+      "@id": "https://jamesweb.dpdns.org/#luminary-literacy",
+      "@type": "Organization",
+      "name": "Luminary Literacy",
+      "description": "Private Organ of Luminary Technicals responsible for education, publishing and literacy initiatives.",
+      "parentOrganization": {
+        "@id": "https://jamesweb.dpdns.org/#organization"
+      }
+    },
+    {
+      "@id": "https://jamesweb.dpdns.org/#jset",
+      "@type": "CreativeWork",
+      "name": "JSET",
+      "description": "A separate research concept associated with James Web Networking. Proposed capabilities are not represented as operational features.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Luminary Technicals Identification Code (LTIC)",
+        "value": "LT-PSC-JWN-2"
+      },
+      "isPartOf": {
+        "@id": "https://jamesweb.dpdns.org/#jwn"
+      }
     }
   ]
 }
-  </script>
+</script>
 
-    <meta name="geo.region" content="IN-BR">
-    <meta name="geo.placename" content="Bihar, India">
     <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg">
     <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
     <link rel="manifest" href="../manifest.json">
@@ -1079,9 +1115,10 @@
     <!-- ── ERROR VIEW ── -->
     <div id="error-view">
         <i class="fas fa-exclamation-triangle" style="font-size: 3rem; color: #f87171;"></i>
-        <h2>Book Not Found</h2>
+        <h2 id="error-title">Unable to open book</h2>
         <p id="error-msg">The requested PDF could not be loaded. Please go back and try again.</p>
-        <button class="btn" onclick="showLibrary()" style="margin-top: 8px;">
+        <a id="error-pdf-link" class="btn" href="/books-library/logical.pdf" target="_blank" rel="noopener noreferrer" style="margin-top:8px;display:none;text-decoration:none;"><i class="fas fa-file-pdf"></i>&nbsp; Open PDF directly</a>
+        <button class="btn" id="back-library-btn" onclick="showLibrary()" style="margin-top: 8px;">
             <i class="fas fa-arrow-left"></i>&nbsp; Back to Library
         </button>
         <button class="btn" id="retry-btn" style="margin-top: 8px; display: none;">
@@ -1097,6 +1134,7 @@
     const BOOKS = [
         {
             key: 'logical',
+            pdfUrl: '../books-library/logical.pdf',
             cover: '../assets/images/james-web-logical-book.jpg',
             title: 'James Web Logical',
             desc: 'A Complete Guide to Ethical Hacking, Tools, Security & Logical Thinking.',
@@ -1118,14 +1156,19 @@
     let pdfWorkerReady = false;
 
     function initPDFWorker() {
+        const pdfjs = window.pdfjsLib;
+        if (!pdfjs || !pdfjs.GlobalWorkerOptions) {
+            pdfWorkerReady = false;
+            return false;
+        }
         try {
-            pdfjsLib.GlobalWorkerOptions.workerSrc = `${PDFJS_CDN}/pdf.worker.min.js`;
+            pdfjs.GlobalWorkerOptions.workerSrc = `${PDFJS_CDN}/pdf.worker.min.js`;
             pdfWorkerReady = true;
+            return true;
         } catch (err) {
-            console.warn('PDF.js worker CDN failed, using inline worker fallback:', err);
-            // Fallback: disable worker (slower but functional)
-            pdfjsLib.GlobalWorkerOptions.workerSrc = '';
-            pdfWorkerReady = true;
+            console.warn('PDF.js worker configuration failed:', err);
+            pdfWorkerReady = false;
+            return false;
         }
     }
     initPDFWorker();
@@ -1138,21 +1181,29 @@
     // ════════════════════════════════════════════════════════════
     //  LOCALSTORAGE HELPERS
     // ════════════════════════════════════════════════════════════
-    function getBookmarks() {
-        try { return JSON.parse(localStorage.getItem('jw-bookmarks') || '{}'); } catch { return {}; }
+    function readLocalState(key, fallback) {
+        try {
+            const value = window.localStorage.getItem(key);
+            return value === null ? fallback : JSON.parse(value);
+        } catch (err) {
+            console.warn('Reader local storage unavailable:', err);
+            return fallback;
+        }
     }
-    function saveBookmarks(bm) { localStorage.setItem('jw-bookmarks', JSON.stringify(bm)); }
-
-    function getRecentlyRead() {
-        try { return JSON.parse(localStorage.getItem('jw-recent') || '[]'); } catch { return []; }
+    function writeLocalState(key, value) {
+        try { window.localStorage.setItem(key, JSON.stringify(value)); return true; }
+        catch (err) { console.warn('Could not save reader state:', err); return false; }
     }
+    function getBookmarks() { return readLocalState('jw-bookmarks', {}); }
+    function saveBookmarks(bm) { return writeLocalState('jw-bookmarks', bm); }
+    function getRecentlyRead() { return readLocalState('jw-recent', []); }
     function addRecentlyRead(bookKey, page) {
         let recent = getRecentlyRead();
         recent = recent.filter(r => r.key !== bookKey);
         const book = BOOKS.find(b => b.key === bookKey);
         recent.unshift({ key: bookKey, title: book?.title || bookKey, page, time: Date.now() });
         if (recent.length > 10) recent = recent.slice(0, 10);
-        localStorage.setItem('jw-recent', JSON.stringify(recent));
+        writeLocalState('jw-recent', recent);
     }
     function getLastPage(bookKey) {
         const recent = getRecentlyRead();
@@ -1204,13 +1255,24 @@
         document.getElementById('fab-panel').style.display = 'none';
         const errView = document.getElementById('error-view');
         errView.style.display = 'flex';
+        const errorTitle = document.getElementById('error-title');
+        if (errorTitle) errorTitle.textContent = retryKey ? 'Reader could not load this book' : 'Book selection unavailable';
         if (msg) document.getElementById('error-msg').textContent = msg;
         const retryBtn = document.getElementById('retry-btn');
-        if (retryKey) {
+        const backLibraryBtn = document.getElementById('back-library-btn');
+        if (backLibraryBtn) backLibraryBtn.style.display = 'inline-flex';
+        const directLink = document.getElementById('error-pdf-link');
+        const book = BOOKS.find(item => item.key === retryKey);
+        if (retryKey && book) {
             retryBtn.style.display = 'inline-flex';
             retryBtn.onclick = () => openBook(retryKey);
+            if (directLink) {
+                directLink.href = book.pdfUrl || `../books-library/${book.key}.pdf`;
+                directLink.style.display = 'inline-flex';
+            }
         } else {
             retryBtn.style.display = 'none';
+            if (directLink) directLink.style.display = 'none';
         }
         hideLoader();
     }
@@ -1306,7 +1368,9 @@
     async function fetchPageCount(bookKey) {
         const el = document.getElementById(`pages-${bookKey}`);
         try {
-            const task = pdfjsLib.getDocument(`../books-library/${bookKey}.pdf`);
+            const book = BOOKS.find(item => item.key === bookKey);
+            if (!window.pdfjsLib || typeof window.pdfjsLib.getDocument !== 'function') throw new Error('PDF.js is unavailable');
+            const task = window.pdfjsLib.getDocument(book?.pdfUrl || `../books-library/${bookKey}.pdf`);
             const doc = await task.promise;
             pageCountCache[bookKey] = doc.numPages;
             if (el) el.textContent = `${doc.numPages} pages`;
@@ -1396,8 +1460,9 @@
         currentBookKey = bookKey;
 
         try {
-            const pdfUrl = `../books-library/${bookKey}.pdf`;
-            const task = pdfjsLib.getDocument(pdfUrl);
+            const pdfUrl = book.pdfUrl || `../books-library/${bookKey}.pdf`;
+            if (!window.pdfjsLib || typeof window.pdfjsLib.getDocument !== 'function') throw new Error('PDF.js is unavailable');
+            const task = window.pdfjsLib.getDocument(pdfUrl);
 
             task.onProgress = ({ loaded, total }) => {
                 if (total) {
@@ -1817,24 +1882,19 @@
         const hash = window.location.hash;
         const params = new URLSearchParams(search);
 
-        let bookKey = params.get('book');
-        let targetPage = parseInt(params.get('page')) || parseInt(params.get('p')) || null;
+        let bookKey = (params.get('book') || '').trim().toLowerCase() || null;
+        let targetPage = parseInt(params.get('page'), 10) || parseInt(params.get('p'), 10) || null;
         let chapter = params.get('chapter') || params.get('ch');
 
         // Check bare keys like ?logical or ?logical&chapter=2 or ?logical&page=9
         const rawKeys = Array.from(params.keys());
-        if (!bookKey && rawKeys.length > 0) {
-            const matched = BOOKS.find(b => rawKeys.includes(b.key));
-            if (matched) {
-                bookKey = matched.key;
-            } else {
-                for (const k of rawKeys) {
-                    if (!['page', 'p', 'chapter', 'ch', 'v'].includes(k.toLowerCase())) {
-                        bookKey = k;
-                        break;
-                    }
-                }
-            }
+        if (!bookKey) {
+            const excludedKeys = new Set(['book', 'page', 'p', 'chapter', 'ch', 'v']);
+            const legacyKey = rawKeys.find(key =>
+                !excludedKeys.has(key.toLowerCase()) &&
+                BOOKS.some(book => book.key === key.toLowerCase())
+            );
+            if (legacyKey) bookKey = legacyKey.toLowerCase();
         }
 
         // Check hash if page or chapter not in search params (e.g. #ch2, #chapter-2, #page=9, #page9, #9)
