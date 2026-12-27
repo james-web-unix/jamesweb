@@ -1,9 +1,12 @@
-const CACHE_NAME = 'james-web-cache-v9';
+const CACHE_NAME = 'james-web-cache-v10';
 const OFFLINE_URL = '/offline.html';
 
 const ASSETS_TO_CACHE = [
   '/',
   '/logical/',
+  '/updates/',
+  '/.well-known/security.txt',
+  '/books-library/logical.pdf',
   '/learning/',
   '/reader/',
   '/about/',
@@ -58,12 +61,25 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // PDF files: ALWAYS network-first — never serve stale cache
+  // PDF files: network-first; cache successful responses for later offline reading.
   if (url.pathname.endsWith('.pdf')) {
     event.respondWith(
-      fetch(event.request).catch(() =>
-        caches.match(event.request)
-      )
+      caches.open(CACHE_NAME).then(async (cache) => {
+        try {
+          const response = await fetch(event.request);
+          if (response && response.ok && event.request.method === 'GET') {
+            await cache.put(event.request, response.clone());
+          }
+          return response;
+        } catch (error) {
+          const cached = await cache.match(event.request);
+          if (cached) return cached;
+          return new Response('This PDF is not available offline yet. Reconnect and open it once to cache it.', {
+            status: 503,
+            headers: { 'Content-Type': 'text/plain; charset=utf-8' }
+          });
+        }
+      })
     );
     return;
   }
