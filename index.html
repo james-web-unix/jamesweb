@@ -63,7 +63,7 @@
       "disambiguatingDescription": "James Web is an independent cybersecurity and ethical hacking education division of Luminary Technicals. It is not affiliated with NASA, ESA, CSA, or the James Webb Space Telescope (JWST).",
       "inLanguage": "en-IN",
       "publisher": {
-        "@id": "https://jamesweb.dpdns.org/#james-web"
+        "@id": "https://jamesweb.dpdns.org/#jwn"
       },
       "creator": {
         "@id": "https://jamesweb.dpdns.org/#person"
@@ -86,7 +86,7 @@
         "@id": "https://jamesweb.dpdns.org/#person"
       },
       "publisher": {
-        "@id": "https://jamesweb.dpdns.org/#james-web"
+        "@id": "https://jamesweb.dpdns.org/#jwn"
       },
       "dateModified": "2026-10-03",
       "primaryImageOfPage": {
@@ -126,15 +126,15 @@
       },
       "department": [
         {
-          "@id": "https://jamesweb.dpdns.org/#james-web"
+          "@id": "https://jamesweb.dpdns.org/#jwn"
         },
         {
-          "@id": "https://jamesweb.dpdns.org/#luminary-books"
+          "@id": "https://jamesweb.dpdns.org/#luminary-literacy"
         }
       ]
     },
     {
-      "@type": "Organization",
+      "@type": "CreativeWork",
       "@id": "https://jamesweb.dpdns.org/#james-web",
       "name": "James Web",
       "alternateName": [
@@ -148,14 +148,8 @@
         "width": 512,
         "height": 512
       },
-      "description": "James Web is a division of Luminary Technicals focused on legal ethical-hacking learning and research. It publishes the James Series of books and a free online reader.",
-      "disambiguatingDescription": "James Web is an independent cybersecurity and ethical hacking education division of Luminary Technicals. It is not affiliated with NASA, ESA, CSA, or the James Webb Space Telescope (JWST).",
-      "parentOrganization": {
-        "@id": "https://jamesweb.dpdns.org/#organization"
-      },
-      "founder": {
-        "@id": "https://jamesweb.dpdns.org/#person"
-      },
+      "description": "James Web is a cybersecurity education and research project under James Web Networking (JWN), a 100%-owned Private Sub-company of Luminary Technicals.",
+      "disambiguatingDescription": "James Web is a cybersecurity education and research project under James Web Networking (JWN), a 100%-owned Private Sub-company of Luminary Technicals. It is not affiliated with NASA, ESA, CSA or the James Webb Space Telescope (JWST).",
       "slogan": "Learn. Practice. Protect.",
       "knowsAbout": [
         "Ethical hacking",
@@ -164,32 +158,38 @@
         "Cybersecurity education",
         "Digital logic",
         "Legal practice labs"
-      ]
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Luminary Technicals Identification Code (LTIC)",
+        "value": "LT-PSC-JWN-1"
+      },
+      "isPartOf": {
+        "@id": "https://jamesweb.dpdns.org/#jwn"
+      }
     },
     {
       "@type": "Organization",
       "@id": "https://jamesweb.dpdns.org/#luminary-books",
       "name": "Luminary Books",
-      "description": "The publishing imprint of Luminary Technicals. It publishes the James Series.",
+      "description": "Publishing imprint under Luminary Literacy. Publisher of James Web Logical.",
       "parentOrganization": {
-        "@id": "https://jamesweb.dpdns.org/#organization"
+        "@id": "https://jamesweb.dpdns.org/#luminary-literacy"
       }
     },
     {
       "@type": "Person",
       "@id": "https://jamesweb.dpdns.org/#person",
       "name": "AR. Abhinav Ranjan",
-      "honorificPrefix": "AR.",
-      "alternateName": ["Abhinav Ranjan", "ar.abhinavranjan", "itzmeabhinavranjan"],
+      "alternateName": [
+        "Abhinav Ranjan",
+        "ar.abhinavranjan",
+        "itzmeabhinavranjan"
+      ],
       "url": "https://abhinavranjan.qzz.io/",
       "image": "https://abhinavranjan.qzz.io/images/profile.png",
-      "jobTitle": "Founder & CEO, Luminary Technicals | Cybersecurity Educator",
-      "description": "Cybersecurity educator, author, and founder of Luminary Technicals from Muzaffarpur, Bihar, India. Author of James Web Logical and holder of the earned AR. founder honorific.",
-      "disambiguatingDescription": "AR. is an exclusive earned organizational honorific representing Authority through leadership and Responsibility towards the Luminary Technicals ecosystem (AR. = Authority and Responsibility).",
-      "birthPlace": {
-        "@type": "Place",
-        "name": "Muzaffarpur, Bihar, India"
-      },
+      "jobTitle": "Author of James Web Logical",
+      "description": "Author of James Web Logical and contributor to James Web educational resources.",
       "nationality": {
         "@type": "Country",
         "name": "India"
@@ -197,11 +197,6 @@
       "worksFor": {
         "@id": "https://jamesweb.dpdns.org/#organization"
       },
-      "award": [
-        "Guinness World Records Recognition 2026",
-        "Golden Book of World Records 2025",
-        "Vidyarthi Vigyan Manthan State Rank 4 2025"
-      ],
       "sameAs": [
         "https://abhinavranjan.qzz.io",
         "https://twitter.com/arabhinavranjan",
@@ -450,10 +445,49 @@
           }
         }
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://jamesweb.dpdns.org/#jwn",
+      "name": "James Web Networking",
+      "alternateName": "JWN",
+      "url": "https://jwn.qzz.io/",
+      "description": "James Web Networking (JWN) is a 100%-owned Private Sub-company of Luminary Technicals. Private Sub-company is an internal ownership classification and does not, by itself, establish separate Private Limited incorporation.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Luminary Technicals Identification Code (LTIC)",
+        "value": "LT-PSC-JWN"
+      },
+      "parentOrganization": {
+        "@id": "https://jamesweb.dpdns.org/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://jamesweb.dpdns.org/#luminary-literacy",
+      "name": "Luminary Literacy",
+      "description": "Private Organ of Luminary Technicals responsible for education, publishing and literacy initiatives.",
+      "parentOrganization": {
+        "@id": "https://jamesweb.dpdns.org/#organization"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://jamesweb.dpdns.org/#jset",
+      "name": "JSET",
+      "description": "A separate research concept associated with James Web Networking. Proposed capabilities are not represented as operational features.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Luminary Technicals Identification Code (LTIC)",
+        "value": "LT-PSC-JWN-2"
+      },
+      "isPartOf": {
+        "@id": "https://jamesweb.dpdns.org/#jwn"
+      }
     }
   ]
 }
-  </script>
+</script>
 
   <!-- GEO: regional hint only -->
   <meta name="geo.region" content="IN-BR">
