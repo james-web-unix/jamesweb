@@ -1,0 +1,5 @@
+Contact: mailto:contact@jwn.qzz.io
+Policy: https://jamesweb.dpdns.org/ethics/#reporting
+Preferred-Languages: en
+Canonical: https://jamesweb.dpdns.org/.well-known/security.txt
+Expires: 2027-12-28T23:59:59.000Z
