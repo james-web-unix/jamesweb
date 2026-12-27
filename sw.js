@@ -61,6 +61,7 @@ self.addEventListener('fetch', (event) => {
           return response;
         } catch (error) {
           return (await cache.match(event.request)) ||
+            (await cache.match(url.origin + url.pathname)) ||
             (await cache.match(OFFLINE_URL)) ||
             new Response('This page is not available offline. Reconnect and try again.', {
               status: 503,
