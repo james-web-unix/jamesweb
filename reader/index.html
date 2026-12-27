@@ -1082,7 +1082,7 @@
         <h2 id="error-title">Unable to open book</h2>
         <p id="error-msg">The requested PDF could not be loaded. Please go back and try again.</p>
         <a id="error-pdf-link" class="btn" href="/books-library/logical.pdf" target="_blank" rel="noopener noreferrer" style="margin-top:8px;display:none;text-decoration:none;"><i class="fas fa-file-pdf"></i>&nbsp; Open PDF directly</a>
-        <button class="btn" id="retry-btn" onclick="showLibrary()" style="margin-top: 8px; display:none;">
+        <button class="btn" id="back-library-btn" onclick="showLibrary()" style="margin-top: 8px;">
             <i class="fas fa-arrow-left"></i>&nbsp; Back to Library
         </button>
         <button class="btn" id="retry-btn" style="margin-top: 8px; display: none;">
@@ -1223,6 +1223,8 @@
         if (errorTitle) errorTitle.textContent = retryKey ? 'Reader could not load this book' : 'Book selection unavailable';
         if (msg) document.getElementById('error-msg').textContent = msg;
         const retryBtn = document.getElementById('retry-btn');
+        const backLibraryBtn = document.getElementById('back-library-btn');
+        if (backLibraryBtn) backLibraryBtn.style.display = 'inline-flex';
         const directLink = document.getElementById('error-pdf-link');
         const book = BOOKS.find(item => item.key === retryKey);
         if (retryKey && book) {
