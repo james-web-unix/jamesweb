@@ -23,7 +23,8 @@ const PAGES = [
   { path: '/contact/' },
   { path: '/privacy/' },
   { path: '/disclaimer/' },
-  { path: '/corrections/' }
+  { path: '/corrections/' },
+  { path: '/updates/' }
 ];
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
