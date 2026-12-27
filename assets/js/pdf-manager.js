@@ -34,7 +34,8 @@ class PDFManager {
         filename: 'logical.pdf',
         pages: 24,
         size: '4.8 MB',
-        published: '2026-05-01',
+        edition: 'First Edition',
+        publicationYear: 2026,
         version: '1.0',
         description: 'A comprehensive 24-page guide to ethical hacking, Kali Linux, and cybersecurity',
         chapters: 5,
@@ -64,7 +65,7 @@ class PDFManager {
   }
 
   /**
-   * Create download link with tracking
+   * Create a direct download link
    */
   createDownloadLink(bookId) {
     const book = this.getBook(bookId);
@@ -138,7 +139,11 @@ class PDFManager {
       },
       publisher: {
         '@type': 'Organization',
-        name: 'Luminary Books'
+        name: 'Luminary Books',
+        parentOrganization: {
+          '@type': 'Organization',
+          name: 'Luminary Literacy'
+        }
       },
       numberOfPages: 24, // Accurate page count
       url: 'https://jamesweb.dpdns.org/logical/'
@@ -149,7 +154,7 @@ class PDFManager {
 // Initialize on DOM ready
 document.addEventListener('DOMContentLoaded', () => {
   window.pdfManager = new PDFManager({
-    basePath: '/books/'
+    basePath: '/books-library/'
   });
 });
 
